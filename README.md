@@ -1,32 +1,35 @@
-# Object Detection in Images using OpenCV
+# Поиск объектов на изображении с использованием OpenCV
 
-This project demonstrates how to perform object detection in an image using Python and the OpenCV library. Specifically, the example focuses on mug detection using the Canny edge detection image processing method.
+Этот проект демонстрирует, как с помощью Python и библиотеки OpenCV можно выполнять поиск объектов на изображении. В частности, пример фокусируется на обнаружении кружки с использованием метода обработки изображений Canny.
 
-## Key Features
-- **Object Detection**: Using the Canny algorithm to identify object boundaries in an image.
-- **Image Processing**: Support for loading, processing, and visualizing images.
-- **Result Visualization**: Displaying the original image and the processing results for a clear presentation of the algorithm's work.
+## Основные возможности
+- **Обнаружение объектов**: Использование алгоритма Canny для выявления границ объектов на изображении.
+- **Работа с изображениями**: Поддержка загрузки, обработки и визуализации изображений.
+- **Визуализация результатов**: Отображение исходного изображения и результатов обработки для наглядного представления работы алгоритма.
 
-## Technologies Used
-- **Python**: Main development language.
-- **OpenCV**: Library for image processing.
-- **Matplotlib**: For visualizing images and processing results.
+## Используемые технологии
+- **Python**: Основной язык разработки.
+- **OpenCV**: Библиотека для обработки изображений.
+- **Matplotlib**: Для визуализации изображений и результатов обработки.
 
-## How to Run the Project
-1. Ensure you have Python installed (version 3.6 and above).
-2. Install the necessary dependencies by running the following command:
-    ```bash
-    pip install opencv-python matplotlib
-    ```
-3. Start Jupyter Notebook and open the project file.
-4. Follow the instructions inside the notebook to perform object detection.
+## Как запустить проект
+1. Убедитесь, что у вас установлен Python (версии 3.6 и выше).
+2. Установите необходимые зависимости, выполнив следующую команду:
+   ```bash
+   pip install opencv-python matplotlib
+   ```
+3. Запустите Jupyter Notebook и откройте файл проекта.
+4. Следуйте инструкциям внутри ноутбука для выполнения поиска объектов.
 
-## Use Cases
-- Object detection in photos or videos.
-- Automating image analysis for industrial or everyday tasks.
-- Learning the basics of computer vision.
+## Примеры использования
+- Обнаружение объектов на фотографиях или видео.
+- Автоматизация анализа изображений для использования в промышленных или бытовых задачах.
+- Обучение основам компьютерного зрения.
 
-## Potential Improvements
-- Adding support for working with video.
-- Integration with machine learning models to improve object detection accuracy.
-- Optimizing code for working with large images or data streams.
+## Потенциальные улучшения
+- Добавление поддержки работы с видео.
+- Интеграция с моделями машинного обучения для повышения точности поиска объектов.
+- Оптимизация кода для работы с большими изображениями или потоками данных.
+
+## Вывод
+Этот проект показывает основы обработки изображений и является полезным инструментом для изучения компьютерного зрения.
